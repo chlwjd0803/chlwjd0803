@@ -20,11 +20,11 @@
 ## 🚀 About Me
 - **👨‍🎓 Major:** Computer Science Engineering at Yeungnam University
 - **💡 Interests:** Backend development
-- **📌 Currently Learning:** FastAPI, Spring Boot 4 & Spring AI 2.0
+- **📌 Currently Learning:** Harness Engineering
 
 ## 🛠️ Tech
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,mysql,mongodb,docker&theme=light"/>
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql,postgresql,docker&theme=light"/>
 </p>
 
 ---
